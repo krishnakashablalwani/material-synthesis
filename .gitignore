@@ -38,3 +38,8 @@ data/*.xlsx
 # Output folders
 output/
 output_ml_iterations//
+
+# Secrets & local tooling caches
+.env
+.pytest_cache/
+.agent/

@@ -1,0 +1,17 @@
+dataset,regime,target,task_type,row_index,record_id,synthesis_method,temperature_K,time_min,microwave_power_kW,pressure_MPa,y_true,y_pred,abs_error,is_correct,best_model
+znfe2o4,ZnFe2O4_Experimental_Synthesis,crystallite_size_nm,regression,0,Dom2012_uS_10min,Microwave_Solid_State,973.0,10.0,3.2,0.101325,47.0,28.707800000000006,18.292199999999994,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,crystallite_size_nm,regression,17,Nitika2021_Z5,Co_Precipitation,773.15,,0.0,0.101325,6.6,21.345083333333342,14.745083333333342,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,crystallite_size_nm,regression,8,Jang2009_PC_1373K,Polymerized_Complex,1373.0,240.0,0.0,0.101325,53.4,53.1999999999999,0.2000000000000952,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,crystallite_size_nm,regression,1,Dom2012_uS_30min,Microwave_Solid_State,973.0,30.0,3.2,0.101325,35.0,28.707800000000006,6.292199999999994,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,crystallite_size_nm,regression,19,PMC9336534_350C,Sol_Gel_Auto_Combustion,623.15,240.0,0.0,0.101325,14.0,9.129083333333341,4.870916666666659,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,crystallite_size_nm,regression,5,Jang2009_PC_1073K,Polymerized_Complex,1073.0,240.0,0.0,0.101325,52.1,50.37719999999999,1.7228000000000137,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,crystallite_size_nm,regression,24,PMC9453939_pH12,Microwave_Hydrothermal,440.65,5.0,1.2,,4.5,3.5,1.0,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_direct_eV,regression,0,Dom2012_uS_10min,Microwave_Solid_State,973.0,10.0,3.2,0.101325,1.93,1.916800000000004,0.013199999999995882,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_direct_eV,regression,21,PMC9336534_750C,Sol_Gel_Auto_Combustion,1023.15,240.0,0.0,0.101325,2.245,2.2398200000000004,0.00517999999999974,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_direct_eV,regression,19,PMC9336534_350C,Sol_Gel_Auto_Combustion,623.15,240.0,0.0,0.101325,2.265,2.251000000000003,0.013999999999997126,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_direct_eV,regression,1,Dom2012_uS_30min,Microwave_Solid_State,973.0,30.0,3.2,0.101325,1.93,1.916800000000004,0.013199999999995882,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_direct_eV,regression,8,Jang2009_PC_1373K,Polymerized_Complex,1373.0,240.0,0.0,0.101325,1.9,1.9000000000000035,3.552713678800501e-15,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_direct_eV,regression,5,Jang2009_PC_1073K,Polymerized_Complex,1073.0,240.0,0.0,0.101325,1.9,1.9000000000000035,3.552713678800501e-15,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_indirect_eV,regression,0,Dom2012_uS_10min,Microwave_Solid_State,973.0,10.0,3.2,0.101325,1.83,1.8300000000000027,2.6645352591003757e-15,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_indirect_eV,regression,1,Dom2012_uS_30min,Microwave_Solid_State,973.0,30.0,3.2,0.101325,1.83,1.8300000000000027,2.6645352591003757e-15,,ExtraTrees
+znfe2o4,ZnFe2O4_Experimental_Synthesis,band_gap_indirect_eV,regression,17,Nitika2021_Z5,Co_Precipitation,773.15,,0.0,0.101325,0.22,0.6108000000000007,0.3908000000000007,,ExtraTrees
